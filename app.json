@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "Iron Dawn: Survivor's Legacy",
+    "slug": "iron-dawn-survivors-legacy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/icon-cortexo.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./src/assets/background-wasteland.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#2C1810"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.irondawn.survivorslegacy",
+      "buildNumber": "1.0.0",
+      "infoPlist": {
+        "UIBackgroundModes": ["background-processing"],
+        "NSCameraUsageDescription": "Este app não usa a câmera",
+        "NSMicrophoneUsageDescription": "Este app não usa o microfone"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/icon-cortexo.png",
+        "backgroundColor": "#2C1810"
+      },
+      "package": "com.irondawn.survivorslegacy",
+      "versionCode": 1,
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE"
+      ]
+    },
+    "web": {
+      "favicon": "./src/assets/icon-cortexo.png",
+      "name": "Iron Dawn: Survivor's Legacy",
+      "shortName": "Iron Dawn",
+      "lang": "pt-BR",
+      "scope": "/",
+      "themeColor": "#8B4513",
+      "backgroundColor": "#2C1810",
+      "display": "standalone",
+      "orientation": "portrait"
+    },
+    "plugins": [
+      [
+        "expo-screen-orientation",
+        {
+          "initialOrientation": "PORTRAIT_UP"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "iron-dawn-survivors-legacy"
+      }
+    }
+  }
+}
+
